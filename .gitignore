@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Datasets (large image files)
+datasets/
+
+# Editor
+.vscode/
+.idea/
+
+# Paper PDF
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
